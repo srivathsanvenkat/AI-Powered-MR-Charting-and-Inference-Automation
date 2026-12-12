@@ -1,0 +1,71 @@
+﻿Question_No,Segment_Variable,Segment,Response,Count,Segment_Base_N,Row_Percentage
+Q1,Gender,Female,Apple,42,134,31.3
+Q1,Gender,Female,OnePlus,20,134,14.9
+Q1,Gender,Female,Other,16,134,11.9
+Q1,Gender,Female,Samsung,39,134,29.1
+Q1,Gender,Female,Xiaomi,17,134,12.7
+Q1,Gender,Male,Apple,40,157,25.5
+Q1,Gender,Male,OnePlus,34,157,21.7
+Q1,Gender,Male,Other,19,157,12.1
+Q1,Gender,Male,Samsung,50,157,31.8
+Q1,Gender,Male,Xiaomi,14,157,8.9
+Q1,Gender,Prefer not to say,Apple,3,9,33.3
+Q1,Gender,Prefer not to say,OnePlus,0,9,0.0
+Q1,Gender,Prefer not to say,Other,2,9,22.2
+Q1,Gender,Prefer not to say,Samsung,3,9,33.3
+Q1,Gender,Prefer not to say,Xiaomi,1,9,11.1
+Q1,Age_Group,18–24,Apple,19,90,21.1
+Q1,Age_Group,18–24,OnePlus,13,90,14.4
+Q1,Age_Group,18–24,Other,16,90,17.8
+Q1,Age_Group,18–24,Samsung,34,90,37.8
+Q1,Age_Group,18–24,Xiaomi,8,90,8.9
+Q1,Age_Group,25–34,Apple,37,102,36.3
+Q1,Age_Group,25–34,OnePlus,16,102,15.7
+Q1,Age_Group,25–34,Other,10,102,9.8
+Q1,Age_Group,25–34,Samsung,29,102,28.4
+Q1,Age_Group,25–34,Xiaomi,10,102,9.8
+Q1,Age_Group,35–44,Apple,20,73,27.4
+Q1,Age_Group,35–44,OnePlus,14,73,19.2
+Q1,Age_Group,35–44,Other,5,73,6.8
+Q1,Age_Group,35–44,Samsung,24,73,32.9
+Q1,Age_Group,35–44,Xiaomi,10,73,13.7
+Q1,Age_Group,45+,Apple,9,35,25.7
+Q1,Age_Group,45+,OnePlus,11,35,31.4
+Q1,Age_Group,45+,Other,6,35,17.1
+Q1,Age_Group,45+,Samsung,5,35,14.3
+Q1,Age_Group,45+,Xiaomi,4,35,11.4
+Q3,Region,East,Dissatisfied,3,49,6.1
+Q3,Region,East,Neutral,6,49,12.2
+Q3,Region,East,Satisfied,27,49,55.1
+Q3,Region,East,Very dissatisfied,2,49,4.1
+Q3,Region,East,Very satisfied,11,49,22.4
+Q3,Region,North,Dissatisfied,3,75,4.0
+Q3,Region,North,Neutral,13,75,17.3
+Q3,Region,North,Satisfied,37,75,49.3
+Q3,Region,North,Very dissatisfied,4,75,5.3
+Q3,Region,North,Very satisfied,18,75,24.0
+Q3,Region,South,Dissatisfied,6,86,7.0
+Q3,Region,South,Neutral,17,86,19.8
+Q3,Region,South,Satisfied,40,86,46.5
+Q3,Region,South,Very dissatisfied,3,86,3.5
+Q3,Region,South,Very satisfied,20,86,23.3
+Q3,Region,West,Dissatisfied,11,90,12.2
+Q3,Region,West,Neutral,22,90,24.4
+Q3,Region,West,Satisfied,34,90,37.8
+Q3,Region,West,Very dissatisfied,6,90,6.7
+Q3,Region,West,Very satisfied,17,90,18.9
+Q2,SEC,SEC A,Battery,15,106,14.2
+Q2,SEC,SEC A,Brand reputation,22,106,20.8
+Q2,SEC,SEC A,Camera,29,106,27.4
+Q2,SEC,SEC A,Performance,16,106,15.1
+Q2,SEC,SEC A,Price,24,106,22.6
+Q2,SEC,SEC B,Battery,16,110,14.5
+Q2,SEC,SEC B,Brand reputation,13,110,11.8
+Q2,SEC,SEC B,Camera,29,110,26.4
+Q2,SEC,SEC B,Performance,16,110,14.5
+Q2,SEC,SEC B,Price,36,110,32.7
+Q2,SEC,SEC C,Battery,12,84,14.3
+Q2,SEC,SEC C,Brand reputation,19,84,22.6
+Q2,SEC,SEC C,Camera,12,84,14.3
+Q2,SEC,SEC C,Performance,20,84,23.8
+Q2,SEC,SEC C,Price,21,84,25.0

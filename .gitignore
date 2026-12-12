@@ -1,0 +1,19 @@
+# API credentials
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+.DS_Store

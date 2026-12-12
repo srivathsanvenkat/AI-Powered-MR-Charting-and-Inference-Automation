@@ -1,0 +1,16 @@
+﻿Variable,Label,Data_Type,Values_or_Coding
+Respondent_ID,Unique respondent identifier,Text,R001–R300
+Age_Group,Respondent age band,Categorical,18–24; 25–34; 35–44; 45+
+Gender,Self-reported gender category,Categorical,Female; Male; Prefer not to say
+Region,Broad geographic region,Categorical,North; South; East; West
+SEC,Illustrative socio-economic classification,Categorical,SEC A; SEC B; SEC C
+Q1_Preferred_Brand,Question response variable,Categorical,See questionnaire
+Q2_Main_Purchase_Factor,Question response variable,Categorical,See questionnaire
+Q3_Satisfaction,Question response variable,Categorical,See questionnaire
+Q4_Recommend_Intention,Question response variable,Categorical,See questionnaire
+Q5_Purchase_Budget,Question response variable,Categorical,See questionnaire
+Feature_Camera_quality,"Selected feature indicator; 1=yes, 0=no",Binary,0; 1
+Feature_Battery_life,"Selected feature indicator; 1=yes, 0=no",Binary,0; 1
+Feature_Fast_charging,"Selected feature indicator; 1=yes, 0=no",Binary,0; 1
+Feature_Display_quality,"Selected feature indicator; 1=yes, 0=no",Binary,0; 1
+Feature_Storage,"Selected feature indicator; 1=yes, 0=no",Binary,0; 1

@@ -1,0 +1,301 @@
+﻿Respondent_ID,Age_Group,Gender,Region,SEC,Q1_Preferred_Brand,Q2_Main_Purchase_Factor,Q3_Satisfaction,Q4_Recommend_Intention,Q5_Purchase_Budget,Feature_Camera_quality,Feature_Battery_life,Feature_Fast_charging,Feature_Display_quality,Feature_Storage
+R001,35–44,Male,South,SEC B,OnePlus,Battery,Satisfied,Not sure,"₹25,001–₹40,000",0,0,1,0,0
+R002,25–34,Female,West,SEC A,Apple,Performance,Satisfied,Definitely,"₹25,001–₹40,000",1,1,0,0,1
+R003,35–44,Male,West,SEC A,Xiaomi,Camera,Very satisfied,Not sure,"₹25,001–₹40,000",1,1,0,0,1
+R004,35–44,Male,West,SEC B,OnePlus,Camera,Neutral,Probably not,"Above ₹40,000",0,0,1,0,0
+R005,18–24,Male,West,SEC C,Samsung,Brand reputation,Neutral,Probably,"Above ₹40,000",0,1,1,1,0
+R006,45+,Female,West,SEC B,Samsung,Battery,Neutral,Not sure,"₹15,000–₹25,000",1,0,0,0,1
+R007,35–44,Female,West,SEC B,OnePlus,Brand reputation,Very satisfied,Not sure,"₹25,001–₹40,000",0,1,0,0,1
+R008,35–44,Male,North,SEC A,Apple,Camera,Satisfied,Definitely not,"₹15,000–₹25,000",1,1,0,0,1
+R009,18–24,Female,West,SEC A,Samsung,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,0,0
+R010,25–34,Female,South,SEC A,Apple,Brand reputation,Very satisfied,Definitely,"Above ₹40,000",0,0,0,0,1
+R011,25–34,Male,East,SEC C,OnePlus,Price,Satisfied,Probably,"₹25,001–₹40,000",0,1,1,1,0
+R012,45+,Female,East,SEC C,Xiaomi,Price,Satisfied,Probably,"Above ₹40,000",1,0,1,0,0
+R013,35–44,Female,West,SEC C,OnePlus,Battery,Neutral,Definitely,"₹15,000–₹25,000",1,0,1,1,1
+R014,35–44,Female,West,SEC C,Apple,Brand reputation,Satisfied,Probably,"₹25,001–₹40,000",1,1,1,1,0
+R015,25–34,Female,South,SEC C,Samsung,Performance,Neutral,Definitely,"₹15,000–₹25,000",0,1,0,1,0
+R016,18–24,Female,West,SEC C,Apple,Camera,Satisfied,Probably not,"Below ₹15,000",1,1,0,1,0
+R017,25–34,Female,West,SEC A,Samsung,Price,Neutral,Probably,"₹15,000–₹25,000",1,0,1,0,0
+R018,18–24,Male,South,SEC A,Apple,Performance,Satisfied,Definitely,"₹25,001–₹40,000",0,1,0,0,0
+R019,35–44,Female,North,SEC A,OnePlus,Price,Satisfied,Definitely,"Below ₹15,000",1,1,0,0,1
+R020,25–34,Male,North,SEC B,Samsung,Price,Satisfied,Definitely,"Above ₹40,000",1,1,0,1,0
+R021,35–44,Male,West,SEC A,Samsung,Camera,Dissatisfied,Probably,"Below ₹15,000",1,1,0,1,0
+R022,25–34,Male,South,SEC C,Samsung,Battery,Satisfied,Definitely,"₹15,000–₹25,000",0,0,0,0,1
+R023,45+,Female,West,SEC B,Other,Performance,Satisfied,Probably,"₹25,001–₹40,000",1,1,1,0,0
+R024,45+,Male,South,SEC B,OnePlus,Brand reputation,Satisfied,Definitely,"Below ₹15,000",1,1,1,1,1
+R025,35–44,Male,West,SEC A,Samsung,Brand reputation,Neutral,Probably,"Above ₹40,000",1,1,1,1,0
+R026,18–24,Male,South,SEC A,Xiaomi,Price,Very satisfied,Probably,"₹25,001–₹40,000",0,1,1,1,0
+R027,25–34,Male,West,SEC A,Apple,Camera,Satisfied,Probably,"Below ₹15,000",0,1,0,1,0
+R028,18–24,Male,North,SEC C,Apple,Camera,Satisfied,Probably,"₹25,001–₹40,000",1,0,1,1,1
+R029,18–24,Male,East,SEC B,Other,Price,Dissatisfied,Definitely,"₹25,001–₹40,000",1,1,0,1,0
+R030,35–44,Female,West,SEC B,Samsung,Camera,Satisfied,Definitely,"₹25,001–₹40,000",0,1,0,0,1
+R031,35–44,Male,West,SEC A,Samsung,Camera,Satisfied,Definitely,"Above ₹40,000",1,0,1,0,0
+R032,45+,Female,West,SEC B,OnePlus,Price,Very dissatisfied,Not sure,"₹25,001–₹40,000",1,1,0,1,0
+R033,25–34,Male,North,SEC B,Samsung,Battery,Satisfied,Definitely not,"₹25,001–₹40,000",1,1,0,1,0
+R034,25–34,Male,South,SEC C,OnePlus,Brand reputation,Very satisfied,Probably not,"₹15,000–₹25,000",1,1,0,0,0
+R035,25–34,Female,North,SEC C,Samsung,Price,Very satisfied,Probably,"₹25,001–₹40,000",1,0,0,1,0
+R036,18–24,Male,North,SEC A,Samsung,Camera,Very satisfied,Probably,"Above ₹40,000",1,1,0,0,0
+R037,18–24,Female,East,SEC C,Samsung,Brand reputation,Very satisfied,Probably,"₹25,001–₹40,000",1,1,1,1,0
+R038,25–34,Male,East,SEC A,Apple,Brand reputation,Satisfied,Not sure,"₹25,001–₹40,000",1,1,1,0,1
+R039,18–24,Female,West,SEC C,Samsung,Brand reputation,Neutral,Not sure,"₹15,000–₹25,000",0,1,0,1,0
+R040,35–44,Male,West,SEC A,Samsung,Camera,Neutral,Not sure,"₹25,001–₹40,000",1,1,1,0,0
+R041,25–34,Female,West,SEC A,Xiaomi,Brand reputation,Very satisfied,Probably not,"Above ₹40,000",1,1,0,0,0
+R042,35–44,Male,West,SEC C,Apple,Price,Satisfied,Probably,"Below ₹15,000",0,0,1,0,0
+R043,35–44,Male,North,SEC A,Apple,Camera,Very satisfied,Not sure,"₹15,000–₹25,000",1,0,0,1,0
+R044,25–34,Male,North,SEC B,Samsung,Price,Dissatisfied,Not sure,"₹25,001–₹40,000",0,1,0,0,0
+R045,35–44,Male,East,SEC B,Apple,Camera,Very satisfied,Probably,"₹15,000–₹25,000",1,0,0,0,0
+R046,35–44,Male,West,SEC A,Samsung,Camera,Satisfied,Probably not,"₹25,001–₹40,000",0,0,1,1,1
+R047,25–34,Male,North,SEC B,OnePlus,Price,Satisfied,Definitely,"Below ₹15,000",1,1,1,0,0
+R048,25–34,Female,South,SEC C,Samsung,Brand reputation,Neutral,Definitely not,"₹15,000–₹25,000",1,1,1,0,0
+R049,35–44,Male,East,SEC C,Xiaomi,Camera,Satisfied,Not sure,"₹25,001–₹40,000",1,0,1,0,1
+R050,18–24,Female,North,SEC A,Other,Camera,Neutral,Definitely,"₹25,001–₹40,000",1,1,0,1,0
+R051,18–24,Male,South,SEC B,Samsung,Price,Satisfied,Not sure,"₹25,001–₹40,000",1,0,0,0,0
+R052,18–24,Female,West,SEC A,Samsung,Camera,Dissatisfied,Definitely,"₹25,001–₹40,000",0,1,0,0,1
+R053,35–44,Male,East,SEC A,Samsung,Camera,Satisfied,Not sure,"₹25,001–₹40,000",0,1,0,0,1
+R054,35–44,Male,North,SEC A,OnePlus,Camera,Neutral,Not sure,"₹25,001–₹40,000",1,0,0,0,1
+R055,35–44,Female,West,SEC C,Samsung,Price,Neutral,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R056,35–44,Male,South,SEC C,Xiaomi,Brand reputation,Very dissatisfied,Probably not,"₹25,001–₹40,000",0,1,0,0,0
+R057,25–34,Male,West,SEC C,OnePlus,Performance,Satisfied,Definitely,"₹25,001–₹40,000",0,1,1,0,1
+R058,25–34,Male,South,SEC B,Xiaomi,Camera,Satisfied,Probably,"Below ₹15,000",0,1,0,0,1
+R059,18–24,Male,East,SEC B,Apple,Battery,Satisfied,Probably,"₹15,000–₹25,000",0,1,1,1,0
+R060,18–24,Male,South,SEC B,Other,Performance,Satisfied,Definitely,"₹25,001–₹40,000",1,1,1,0,0
+R061,35–44,Male,South,SEC B,Samsung,Performance,Satisfied,Probably,"Above ₹40,000",0,1,0,0,0
+R062,25–34,Female,West,SEC B,Apple,Battery,Very dissatisfied,Probably,"₹25,001–₹40,000",0,1,0,1,0
+R063,25–34,Female,North,SEC A,Samsung,Performance,Very dissatisfied,Probably,"Below ₹15,000",1,1,1,1,1
+R064,35–44,Female,North,SEC A,Other,Performance,Satisfied,Probably,"₹25,001–₹40,000",1,0,1,1,0
+R065,25–34,Male,South,SEC C,Apple,Brand reputation,Satisfied,Probably not,"₹15,000–₹25,000",1,1,0,0,0
+R066,25–34,Female,East,SEC B,Xiaomi,Camera,Neutral,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R067,25–34,Male,West,SEC C,Samsung,Price,Dissatisfied,Probably not,"Above ₹40,000",1,1,1,0,0
+R068,25–34,Male,West,SEC A,Other,Price,Very satisfied,Probably,"₹25,001–₹40,000",0,1,1,0,0
+R069,18–24,Female,South,SEC B,Apple,Camera,Satisfied,Probably,"₹25,001–₹40,000",0,0,0,0,0
+R070,25–34,Male,South,SEC A,Apple,Camera,Neutral,Probably,"₹15,000–₹25,000",0,1,0,1,0
+R071,18–24,Male,North,SEC A,Other,Camera,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,0,1
+R072,25–34,Female,East,SEC A,Apple,Battery,Satisfied,Probably,"Above ₹40,000",0,0,0,1,0
+R073,35–44,Female,West,SEC A,Apple,Battery,Very dissatisfied,Probably,"₹25,001–₹40,000",0,0,1,0,0
+R074,18–24,Female,East,SEC C,Apple,Brand reputation,Very dissatisfied,Definitely,"₹25,001–₹40,000",1,0,0,0,0
+R075,18–24,Female,East,SEC A,Samsung,Price,Dissatisfied,Probably,"₹15,000–₹25,000",0,0,0,1,0
+R076,25–34,Female,South,SEC B,Samsung,Price,Neutral,Probably,"Below ₹15,000",1,0,0,1,0
+R077,25–34,Male,West,SEC B,Samsung,Brand reputation,Satisfied,Probably,"Below ₹15,000",0,1,0,0,0
+R078,35–44,Female,South,SEC B,Samsung,Performance,Satisfied,Not sure,"₹15,000–₹25,000",1,1,1,1,0
+R079,25–34,Female,North,SEC B,Xiaomi,Performance,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,0,0
+R080,35–44,Male,South,SEC A,OnePlus,Performance,Satisfied,Definitely not,"Above ₹40,000",1,1,1,0,1
+R081,35–44,Male,North,SEC C,Apple,Performance,Satisfied,Not sure,"₹25,001–₹40,000",1,1,0,1,0
+R082,25–34,Male,North,SEC C,Apple,Camera,Satisfied,Definitely not,"₹15,000–₹25,000",1,1,1,0,0
+R083,35–44,Male,North,SEC B,Apple,Camera,Satisfied,Not sure,"Below ₹15,000",0,1,1,0,0
+R084,18–24,Male,South,SEC B,OnePlus,Price,Neutral,Definitely,"₹15,000–₹25,000",1,0,1,0,0
+R085,18–24,Female,East,SEC A,Other,Battery,Satisfied,Probably,"Above ₹40,000",1,0,0,0,0
+R086,18–24,Prefer not to say,South,SEC C,Other,Performance,Satisfied,Definitely,"₹15,000–₹25,000",0,1,1,0,0
+R087,35–44,Male,South,SEC A,Apple,Camera,Very satisfied,Not sure,"₹25,001–₹40,000",0,1,1,0,0
+R088,25–34,Male,West,SEC A,Samsung,Battery,Very satisfied,Probably,"Above ₹40,000",1,1,1,1,0
+R089,18–24,Female,West,SEC A,Apple,Camera,Neutral,Probably,"Below ₹15,000",0,1,0,1,1
+R090,25–34,Male,East,SEC C,Apple,Price,Satisfied,Probably not,"₹25,001–₹40,000",1,0,0,0,1
+R091,18–24,Male,South,SEC B,Apple,Price,Satisfied,Definitely,"Above ₹40,000",0,0,0,0,1
+R092,35–44,Female,West,SEC C,OnePlus,Price,Neutral,Probably,"₹15,000–₹25,000",1,0,1,1,0
+R093,25–34,Male,North,SEC C,Apple,Performance,Satisfied,Not sure,"Below ₹15,000",0,0,1,0,0
+R094,25–34,Male,South,SEC A,Samsung,Camera,Very satisfied,Definitely,"Above ₹40,000",0,0,0,0,0
+R095,25–34,Female,West,SEC C,Apple,Brand reputation,Satisfied,Probably,"Above ₹40,000",0,1,1,1,0
+R096,25–34,Female,South,SEC B,Apple,Battery,Very satisfied,Not sure,"₹25,001–₹40,000",1,1,1,0,0
+R097,25–34,Male,West,SEC B,Samsung,Price,Neutral,Definitely,"₹25,001–₹40,000",0,1,0,0,0
+R098,18–24,Female,East,SEC A,Samsung,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,0,0
+R099,18–24,Female,East,SEC C,OnePlus,Brand reputation,Very satisfied,Probably,"Above ₹40,000",0,1,1,0,0
+R100,45+,Female,South,SEC A,Apple,Price,Very satisfied,Not sure,"₹15,000–₹25,000",0,1,1,0,0
+R101,45+,Female,South,SEC A,Apple,Performance,Satisfied,Definitely,"Below ₹15,000",0,0,0,1,1
+R102,35–44,Male,South,SEC B,OnePlus,Price,Very satisfied,Probably not,"₹25,001–₹40,000",1,1,1,0,0
+R103,18–24,Male,North,SEC A,OnePlus,Battery,Neutral,Probably not,"Above ₹40,000",1,0,1,1,1
+R104,45+,Female,West,SEC A,Apple,Brand reputation,Very satisfied,Definitely,"Above ₹40,000",1,0,1,1,0
+R105,35–44,Prefer not to say,South,SEC B,Xiaomi,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,0,0
+R106,35–44,Male,East,SEC B,Other,Camera,Satisfied,Probably,"Below ₹15,000",1,1,1,0,0
+R107,25–34,Female,West,SEC C,OnePlus,Performance,Satisfied,Not sure,"Above ₹40,000",1,1,0,0,0
+R108,18–24,Male,West,SEC A,OnePlus,Price,Very satisfied,Probably,"Above ₹40,000",0,1,0,1,0
+R109,18–24,Female,South,SEC B,Samsung,Camera,Neutral,Definitely,"₹25,001–₹40,000",1,1,0,0,0
+R110,45+,Prefer not to say,South,SEC B,Other,Camera,Dissatisfied,Definitely,"₹25,001–₹40,000",1,0,0,1,1
+R111,25–34,Male,West,SEC B,Apple,Price,Very satisfied,Definitely not,"₹15,000–₹25,000",1,1,1,1,0
+R112,18–24,Male,East,SEC B,Other,Brand reputation,Very satisfied,Probably,"₹15,000–₹25,000",0,1,0,1,0
+R113,25–34,Female,West,SEC B,Apple,Brand reputation,Dissatisfied,Probably not,"Below ₹15,000",0,0,0,1,1
+R114,25–34,Male,West,SEC C,Samsung,Camera,Satisfied,Probably,"Below ₹15,000",1,1,0,1,0
+R115,18–24,Female,West,SEC A,Samsung,Brand reputation,Very satisfied,Probably not,"₹15,000–₹25,000",1,1,0,1,0
+R116,35–44,Female,North,SEC A,OnePlus,Price,Very satisfied,Definitely,"Above ₹40,000",1,1,0,1,0
+R117,35–44,Female,East,SEC B,OnePlus,Price,Neutral,Definitely,"Below ₹15,000",1,1,1,1,0
+R118,35–44,Male,North,SEC C,Samsung,Battery,Neutral,Probably not,"₹15,000–₹25,000",1,1,1,1,0
+R119,25–34,Female,East,SEC A,OnePlus,Performance,Satisfied,Probably not,"₹25,001–₹40,000",1,1,0,1,0
+R120,25–34,Male,West,SEC B,Xiaomi,Price,Dissatisfied,Probably,"₹15,000–₹25,000",0,1,1,0,1
+R121,25–34,Male,South,SEC C,Apple,Price,Satisfied,Probably,"Below ₹15,000",1,1,1,1,0
+R122,35–44,Female,South,SEC B,Apple,Battery,Satisfied,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R123,18–24,Female,North,SEC C,Samsung,Brand reputation,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,1,0
+R124,25–34,Female,West,SEC B,OnePlus,Price,Satisfied,Definitely,"₹25,001–₹40,000",0,1,0,0,1
+R125,18–24,Male,North,SEC B,Samsung,Camera,Satisfied,Probably not,"Above ₹40,000",0,1,0,1,1
+R126,25–34,Male,North,SEC A,Xiaomi,Brand reputation,Very satisfied,Probably,"Below ₹15,000",0,1,1,1,1
+R127,25–34,Female,South,SEC C,Apple,Camera,Satisfied,Not sure,"Above ₹40,000",1,1,0,1,1
+R128,18–24,Male,North,SEC B,Apple,Price,Neutral,Definitely,"Above ₹40,000",1,1,1,0,1
+R129,18–24,Female,South,SEC B,Samsung,Price,Very satisfied,Definitely,"Above ₹40,000",0,1,1,1,0
+R130,25–34,Male,South,SEC B,Samsung,Camera,Satisfied,Not sure,"₹25,001–₹40,000",0,0,1,1,1
+R131,18–24,Male,South,SEC B,OnePlus,Camera,Neutral,Probably,"₹25,001–₹40,000",1,1,1,1,0
+R132,45+,Male,North,SEC B,OnePlus,Performance,Satisfied,Not sure,"₹25,001–₹40,000",1,0,1,1,0
+R133,25–34,Male,North,SEC B,Apple,Battery,Neutral,Definitely,"₹25,001–₹40,000",1,1,1,1,1
+R134,25–34,Male,South,SEC C,Other,Battery,Neutral,Probably not,"Below ₹15,000",0,1,0,1,0
+R135,25–34,Female,North,SEC B,Other,Performance,Neutral,Not sure,"Above ₹40,000",0,0,0,0,0
+R136,18–24,Female,East,SEC B,Xiaomi,Camera,Very satisfied,Probably not,"₹25,001–₹40,000",0,0,1,1,0
+R137,45+,Female,North,SEC A,Samsung,Camera,Satisfied,Definitely,"₹25,001–₹40,000",0,0,0,0,0
+R138,25–34,Male,South,SEC B,OnePlus,Performance,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,1,1
+R139,35–44,Male,South,SEC B,Xiaomi,Price,Satisfied,Probably,"Below ₹15,000",1,0,0,1,0
+R140,18–24,Male,South,SEC A,Apple,Brand reputation,Very satisfied,Probably,"₹25,001–₹40,000",1,1,1,0,1
+R141,25–34,Male,North,SEC A,Samsung,Brand reputation,Satisfied,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R142,25–34,Female,North,SEC B,Xiaomi,Price,Satisfied,Definitely,"₹15,000–₹25,000",1,1,0,0,1
+R143,45+,Male,West,SEC B,OnePlus,Camera,Satisfied,Probably,"₹15,000–₹25,000",1,0,0,1,0
+R144,25–34,Female,North,SEC B,Apple,Price,Very satisfied,Probably,"₹15,000–₹25,000",1,1,0,0,1
+R145,25–34,Female,South,SEC A,Other,Price,Neutral,Probably,"₹25,001–₹40,000",1,0,1,0,0
+R146,18–24,Male,South,SEC A,OnePlus,Camera,Dissatisfied,Definitely,"₹15,000–₹25,000",1,1,0,1,0
+R147,25–34,Prefer not to say,South,SEC A,Apple,Camera,Very satisfied,Probably,"Above ₹40,000",1,0,1,0,0
+R148,25–34,Male,South,SEC C,Apple,Brand reputation,Dissatisfied,Probably,"Below ₹15,000",1,0,1,1,0
+R149,25–34,Female,West,SEC C,Apple,Performance,Very satisfied,Probably,"₹15,000–₹25,000",0,0,0,0,0
+R150,18–24,Male,West,SEC A,Samsung,Brand reputation,Dissatisfied,Probably,"₹15,000–₹25,000",1,1,1,0,1
+R151,35–44,Female,South,SEC B,Xiaomi,Price,Dissatisfied,Probably,"₹25,001–₹40,000",1,1,1,0,1
+R152,45+,Male,South,SEC A,Xiaomi,Camera,Very satisfied,Not sure,"₹15,000–₹25,000",1,1,1,0,1
+R153,18–24,Male,South,SEC A,Samsung,Price,Neutral,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R154,25–34,Female,South,SEC A,Samsung,Price,Very dissatisfied,Probably,"Above ₹40,000",1,1,0,1,0
+R155,18–24,Female,East,SEC A,Xiaomi,Performance,Dissatisfied,Definitely not,"₹15,000–₹25,000",0,1,1,0,1
+R156,35–44,Female,North,SEC B,Samsung,Camera,Very dissatisfied,Probably,"₹25,001–₹40,000",0,1,1,0,1
+R157,25–34,Prefer not to say,South,SEC C,Apple,Price,Satisfied,Probably not,"Below ₹15,000",0,1,1,0,0
+R158,35–44,Female,West,SEC A,Apple,Performance,Very satisfied,Not sure,"₹15,000–₹25,000",1,1,1,0,1
+R159,35–44,Male,North,SEC B,OnePlus,Camera,Neutral,Definitely,"₹15,000–₹25,000",0,0,0,1,0
+R160,35–44,Male,South,SEC B,Samsung,Price,Satisfied,Probably,"Below ₹15,000",1,1,1,0,1
+R161,18–24,Male,East,SEC C,OnePlus,Price,Satisfied,Not sure,"₹25,001–₹40,000",1,0,0,1,1
+R162,45+,Female,North,SEC B,Apple,Battery,Satisfied,Definitely not,"₹25,001–₹40,000",1,0,1,0,1
+R163,18–24,Male,North,SEC A,OnePlus,Brand reputation,Satisfied,Probably,"₹25,001–₹40,000",1,1,0,0,0
+R164,18–24,Female,North,SEC B,Samsung,Price,Very satisfied,Definitely,"₹25,001–₹40,000",1,0,0,0,0
+R165,25–34,Male,West,SEC A,Apple,Performance,Neutral,Probably,"₹25,001–₹40,000",1,1,1,0,0
+R166,25–34,Male,North,SEC C,Apple,Performance,Very satisfied,Definitely,"₹15,000–₹25,000",1,1,1,1,1
+R167,35–44,Male,North,SEC B,Samsung,Performance,Neutral,Not sure,"Below ₹15,000",1,1,1,0,0
+R168,35–44,Male,North,SEC B,Samsung,Price,Neutral,Probably,"Below ₹15,000",1,1,0,0,1
+R169,25–34,Female,North,SEC A,Samsung,Price,Satisfied,Not sure,"₹25,001–₹40,000",0,1,0,1,1
+R170,45+,Male,East,SEC B,Apple,Performance,Satisfied,Probably not,"Above ₹40,000",1,1,1,1,0
+R171,25–34,Female,South,SEC C,Samsung,Camera,Satisfied,Probably,"Below ₹15,000",0,0,0,1,0
+R172,25–34,Male,East,SEC B,Other,Battery,Very dissatisfied,Probably,"₹25,001–₹40,000",1,1,0,1,1
+R173,18–24,Female,East,SEC B,Apple,Brand reputation,Neutral,Not sure,"₹25,001–₹40,000",1,0,1,1,0
+R174,45+,Female,West,SEC C,Xiaomi,Price,Satisfied,Not sure,"Above ₹40,000",1,0,0,1,0
+R175,18–24,Female,North,SEC C,Other,Brand reputation,Very satisfied,Probably not,"₹25,001–₹40,000",1,1,1,1,0
+R176,18–24,Female,West,SEC A,Samsung,Performance,Very satisfied,Definitely,"₹25,001–₹40,000",1,1,0,0,0
+R177,25–34,Female,East,SEC B,OnePlus,Brand reputation,Satisfied,Probably,"₹25,001–₹40,000",1,0,1,1,1
+R178,45+,Male,North,SEC B,Other,Camera,Dissatisfied,Definitely,"Above ₹40,000",1,1,1,0,0
+R179,45+,Male,West,SEC B,OnePlus,Performance,Neutral,Probably not,"Below ₹15,000",1,1,1,1,0
+R180,35–44,Female,West,SEC A,Apple,Battery,Very satisfied,Not sure,"Above ₹40,000",1,1,1,1,0
+R181,45+,Female,South,SEC A,Apple,Brand reputation,Neutral,Probably,"Below ₹15,000",1,0,0,0,0
+R182,45+,Female,West,SEC C,Samsung,Brand reputation,Satisfied,Definitely,"Above ₹40,000",1,1,1,1,0
+R183,25–34,Male,South,SEC C,Apple,Brand reputation,Neutral,Probably,"Below ₹15,000",1,1,1,1,1
+R184,25–34,Female,East,SEC C,Other,Camera,Satisfied,Not sure,"₹15,000–₹25,000",1,1,1,0,0
+R185,35–44,Female,West,SEC C,Other,Price,Satisfied,Definitely,"Below ₹15,000",1,1,1,0,0
+R186,35–44,Female,South,SEC B,Samsung,Price,Dissatisfied,Definitely,"₹15,000–₹25,000",1,1,1,1,1
+R187,25–34,Male,West,SEC C,OnePlus,Battery,Satisfied,Probably not,"₹15,000–₹25,000",1,0,1,1,0
+R188,18–24,Female,South,SEC C,Samsung,Battery,Neutral,Not sure,"Below ₹15,000",0,0,1,0,1
+R189,35–44,Male,West,SEC B,Xiaomi,Battery,Very dissatisfied,Definitely,"₹15,000–₹25,000",1,1,0,0,0
+R190,18–24,Male,East,SEC B,Samsung,Camera,Very satisfied,Probably,"₹15,000–₹25,000",1,1,0,1,0
+R191,45+,Male,North,SEC A,Other,Brand reputation,Very satisfied,Definitely not,"₹25,001–₹40,000",1,1,1,0,0
+R192,18–24,Male,South,SEC B,Xiaomi,Performance,Neutral,Not sure,"Above ₹40,000",0,1,0,0,1
+R193,18–24,Male,South,SEC A,Samsung,Price,Satisfied,Probably,"₹25,001–₹40,000",1,1,1,0,1
+R194,35–44,Female,North,SEC A,Samsung,Brand reputation,Very satisfied,Probably,"Below ₹15,000",1,1,1,0,0
+R195,18–24,Male,North,SEC B,Xiaomi,Battery,Satisfied,Probably,"₹15,000–₹25,000",0,1,0,1,0
+R196,18–24,Male,South,SEC B,Samsung,Battery,Neutral,Definitely,"Above ₹40,000",1,1,1,1,0
+R197,25–34,Female,North,SEC A,Apple,Price,Satisfied,Not sure,"Below ₹15,000",0,1,1,1,0
+R198,45+,Male,North,SEC C,Other,Brand reputation,Satisfied,Definitely,"₹15,000–₹25,000",1,1,1,1,1
+R199,18–24,Female,West,SEC C,Apple,Performance,Neutral,Definitely,"Above ₹40,000",0,1,0,0,1
+R200,25–34,Male,East,SEC A,Apple,Brand reputation,Satisfied,Not sure,"Above ₹40,000",1,0,1,0,1
+R201,35–44,Male,West,SEC A,Apple,Performance,Neutral,Probably not,"₹15,000–₹25,000",1,0,0,0,0
+R202,45+,Male,South,SEC A,Samsung,Performance,Satisfied,Not sure,"₹25,001–₹40,000",0,0,1,0,1
+R203,25–34,Male,West,SEC C,Other,Camera,Dissatisfied,Probably,"₹15,000–₹25,000",1,0,0,0,0
+R204,18–24,Male,East,SEC C,Samsung,Battery,Neutral,Probably,"₹25,001–₹40,000",0,1,1,0,0
+R205,18–24,Male,North,SEC A,Samsung,Camera,Very satisfied,Probably,"Below ₹15,000",1,0,1,0,1
+R206,18–24,Male,North,SEC C,Samsung,Performance,Dissatisfied,Probably,"Below ₹15,000",0,1,1,0,0
+R207,18–24,Female,East,SEC A,Other,Price,Satisfied,Probably,"₹25,001–₹40,000",0,1,0,1,1
+R208,35–44,Male,North,SEC B,Samsung,Camera,Very satisfied,Probably,"₹15,000–₹25,000",1,1,1,1,1
+R209,18–24,Male,South,SEC C,Xiaomi,Performance,Very satisfied,Probably,"₹25,001–₹40,000",0,1,1,1,1
+R210,25–34,Female,West,SEC A,OnePlus,Camera,Neutral,Probably not,"₹15,000–₹25,000",1,1,0,1,0
+R211,35–44,Female,North,SEC A,Xiaomi,Brand reputation,Very satisfied,Definitely not,"Above ₹40,000",0,1,1,1,0
+R212,25–34,Male,North,SEC B,Other,Camera,Satisfied,Definitely,"Above ₹40,000",1,1,1,0,1
+R213,18–24,Female,West,SEC B,Xiaomi,Performance,Very satisfied,Probably,"₹15,000–₹25,000",1,0,1,1,1
+R214,35–44,Female,East,SEC C,Other,Performance,Satisfied,Definitely,"₹25,001–₹40,000",0,1,1,0,0
+R215,35–44,Female,North,SEC C,Samsung,Camera,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,0,1
+R216,35–44,Female,West,SEC A,Xiaomi,Brand reputation,Satisfied,Probably,"₹15,000–₹25,000",1,0,1,0,0
+R217,18–24,Female,West,SEC A,Apple,Camera,Satisfied,Definitely,"₹15,000–₹25,000",1,1,1,0,0
+R218,18–24,Male,South,SEC C,Apple,Battery,Very satisfied,Not sure,"Above ₹40,000",0,1,0,0,1
+R219,45+,Female,East,SEC A,Other,Battery,Satisfied,Probably,"Above ₹40,000",1,1,1,1,0
+R220,25–34,Male,South,SEC C,Other,Brand reputation,Satisfied,Probably not,"Above ₹40,000",0,1,1,1,0
+R221,25–34,Male,North,SEC B,OnePlus,Price,Neutral,Definitely,"Above ₹40,000",0,1,1,1,1
+R222,25–34,Female,East,SEC A,Apple,Price,Very satisfied,Definitely,"Above ₹40,000",1,0,1,1,1
+R223,35–44,Female,South,SEC C,Apple,Brand reputation,Very satisfied,Probably,"₹15,000–₹25,000",1,0,0,0,1
+R224,45+,Male,East,SEC A,Apple,Battery,Satisfied,Definitely,"Above ₹40,000",0,1,0,0,0
+R225,25–34,Female,West,SEC B,Apple,Camera,Satisfied,Probably,"₹25,001–₹40,000",1,1,0,1,1
+R226,45+,Female,North,SEC B,Apple,Price,Satisfied,Definitely not,"₹15,000–₹25,000",1,0,0,0,0
+R227,18–24,Male,East,SEC B,Samsung,Camera,Neutral,Definitely,"₹25,001–₹40,000",0,1,0,0,0
+R228,25–34,Prefer not to say,North,SEC B,Samsung,Performance,Satisfied,Definitely,"₹15,000–₹25,000",1,1,0,0,0
+R229,25–34,Male,West,SEC B,OnePlus,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,1,1
+R230,18–24,Female,South,SEC C,Apple,Camera,Satisfied,Probably,"₹15,000–₹25,000",0,1,0,1,1
+R231,18–24,Male,East,SEC C,Other,Performance,Very satisfied,Probably,"Below ₹15,000",1,1,0,0,1
+R232,25–34,Male,East,SEC B,OnePlus,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,1,1
+R233,45+,Female,South,SEC A,Samsung,Brand reputation,Satisfied,Not sure,"Above ₹40,000",1,1,0,0,0
+R234,25–34,Male,East,SEC B,Samsung,Price,Satisfied,Definitely,"₹25,001–₹40,000",0,1,0,0,0
+R235,45+,Female,West,SEC C,Apple,Performance,Very satisfied,Probably,"₹25,001–₹40,000",0,1,1,0,0
+R236,35–44,Female,East,SEC A,Other,Brand reputation,Neutral,Not sure,"₹15,000–₹25,000",1,1,1,0,0
+R237,25–34,Male,West,SEC B,Samsung,Performance,Dissatisfied,Probably not,"₹15,000–₹25,000",1,0,0,1,0
+R238,35–44,Female,West,SEC B,Apple,Price,Very satisfied,Probably,"₹15,000–₹25,000",1,1,1,0,1
+R239,18–24,Female,South,SEC A,Other,Battery,Satisfied,Probably,"Above ₹40,000",1,1,0,1,1
+R240,18–24,Male,South,SEC B,Other,Brand reputation,Neutral,Definitely,"₹15,000–₹25,000",1,1,0,0,1
+R241,35–44,Prefer not to say,North,SEC B,Samsung,Price,Satisfied,Definitely,"₹25,001–₹40,000",0,0,1,1,0
+R242,35–44,Male,West,SEC C,Samsung,Price,Neutral,Definitely,"₹25,001–₹40,000",1,1,1,1,0
+R243,18–24,Male,South,SEC C,Samsung,Price,Satisfied,Not sure,"₹25,001–₹40,000",0,0,1,1,0
+R244,25–34,Prefer not to say,South,SEC C,Samsung,Performance,Dissatisfied,Probably,"Above ₹40,000",1,1,0,1,0
+R245,25–34,Female,North,SEC B,Samsung,Brand reputation,Very dissatisfied,Not sure,"₹15,000–₹25,000",1,1,0,1,0
+R246,45+,Female,West,SEC A,OnePlus,Battery,Very satisfied,Definitely,"Above ₹40,000",1,1,0,0,0
+R247,25–34,Female,South,SEC B,Xiaomi,Brand reputation,Satisfied,Probably not,"₹25,001–₹40,000",1,1,0,1,0
+R248,25–34,Female,East,SEC C,Apple,Battery,Satisfied,Not sure,"₹25,001–₹40,000",0,0,1,1,1
+R249,25–34,Male,North,SEC B,OnePlus,Camera,Very satisfied,Definitely,"₹25,001–₹40,000",0,0,0,0,0
+R250,25–34,Female,West,SEC C,Samsung,Camera,Satisfied,Definitely,"Above ₹40,000",0,1,1,0,0
+R251,35–44,Female,North,SEC A,Xiaomi,Battery,Very dissatisfied,Definitely,"Above ₹40,000",1,0,1,0,0
+R252,45+,Female,North,SEC C,OnePlus,Price,Very satisfied,Probably not,"₹15,000–₹25,000",0,1,1,0,0
+R253,25–34,Female,West,SEC A,Xiaomi,Performance,Satisfied,Definitely,"Above ₹40,000",1,1,0,0,0
+R254,18–24,Male,West,SEC A,Other,Brand reputation,Neutral,Probably,"₹25,001–₹40,000",0,1,0,0,0
+R255,18–24,Female,North,SEC B,Apple,Camera,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,1,0
+R256,35–44,Female,South,SEC A,Samsung,Battery,Satisfied,Not sure,"Above ₹40,000",1,0,1,0,0
+R257,35–44,Female,West,SEC A,Samsung,Price,Very dissatisfied,Probably,"₹15,000–₹25,000",1,1,0,1,1
+R258,18–24,Male,West,SEC A,Apple,Performance,Satisfied,Probably,"₹25,001–₹40,000",1,1,1,0,0
+R259,18–24,Male,South,SEC B,Other,Performance,Very satisfied,Definitely not,"Below ₹15,000",1,1,1,1,0
+R260,25–34,Male,South,SEC C,Apple,Performance,Very satisfied,Definitely,"₹15,000–₹25,000",0,1,0,0,0
+R261,18–24,Female,West,SEC A,OnePlus,Camera,Dissatisfied,Not sure,"Above ₹40,000",0,1,1,0,0
+R262,35–44,Female,West,SEC B,Apple,Price,Satisfied,Definitely,"₹15,000–₹25,000",0,1,0,0,0
+R263,25–34,Male,West,SEC C,Samsung,Price,Satisfied,Probably,"₹15,000–₹25,000",1,1,1,1,1
+R264,18–24,Male,East,SEC A,Samsung,Price,Very satisfied,Probably not,"₹15,000–₹25,000",1,1,0,0,0
+R265,45+,Male,North,SEC A,OnePlus,Price,Satisfied,Not sure,"₹15,000–₹25,000",1,1,1,1,1
+R266,18–24,Male,West,SEC C,OnePlus,Price,Dissatisfied,Not sure,"Above ₹40,000",1,1,1,0,0
+R267,25–34,Male,West,SEC C,Apple,Performance,Satisfied,Probably,"Above ₹40,000",1,1,1,1,0
+R268,18–24,Female,West,SEC B,Samsung,Price,Very dissatisfied,Probably,"Below ₹15,000",1,0,0,0,0
+R269,18–24,Female,North,SEC C,OnePlus,Price,Satisfied,Probably,"₹25,001–₹40,000",1,0,1,1,0
+R270,18–24,Male,North,SEC A,Samsung,Brand reputation,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,0,0
+R271,18–24,Female,West,SEC B,Other,Battery,Neutral,Probably,"₹25,001–₹40,000",1,0,1,0,1
+R272,18–24,Male,North,SEC B,Samsung,Brand reputation,Satisfied,Probably,"₹15,000–₹25,000",0,1,0,0,1
+R273,18–24,Male,West,SEC A,Samsung,Battery,Satisfied,Probably,"₹15,000–₹25,000",1,1,0,0,1
+R274,25–34,Male,South,SEC C,Apple,Performance,Neutral,Probably,"₹15,000–₹25,000",0,1,0,0,0
+R275,35–44,Male,East,SEC B,Apple,Battery,Satisfied,Probably,"₹25,001–₹40,000",1,1,0,1,1
+R276,25–34,Male,West,SEC C,Apple,Battery,Satisfied,Definitely,"₹25,001–₹40,000",0,0,0,0,0
+R277,25–34,Male,South,SEC B,Apple,Brand reputation,Very dissatisfied,Probably not,"₹15,000–₹25,000",0,1,1,0,1
+R278,25–34,Male,South,SEC B,Other,Camera,Very satisfied,Probably,"Above ₹40,000",0,1,0,1,1
+R279,45+,Male,East,SEC A,OnePlus,Camera,Satisfied,Definitely,"₹25,001–₹40,000",0,1,1,0,1
+R280,35–44,Female,East,SEC A,Apple,Camera,Very satisfied,Not sure,"₹15,000–₹25,000",0,1,0,0,1
+R281,18–24,Male,South,SEC C,Apple,Price,Satisfied,Not sure,"Above ₹40,000",1,1,1,1,1
+R282,18–24,Male,East,SEC A,Samsung,Brand reputation,Very satisfied,Definitely,"Above ₹40,000",1,1,1,1,0
+R283,18–24,Female,West,SEC A,OnePlus,Price,Neutral,Definitely,"Below ₹15,000",1,1,0,1,1
+R284,18–24,Female,South,SEC A,Samsung,Price,Very satisfied,Definitely,"₹25,001–₹40,000",1,1,1,0,0
+R285,25–34,Male,North,SEC A,OnePlus,Price,Neutral,Definitely,"₹15,000–₹25,000",1,1,1,1,1
+R286,25–34,Male,South,SEC C,Samsung,Performance,Satisfied,Not sure,"₹25,001–₹40,000",1,1,1,0,1
+R287,18–24,Female,South,SEC B,Other,Camera,Satisfied,Definitely not,"₹15,000–₹25,000",1,1,0,1,0
+R288,25–34,Female,North,SEC C,Apple,Battery,Satisfied,Definitely,"₹25,001–₹40,000",1,1,0,1,0
+R289,25–34,Female,North,SEC A,Xiaomi,Performance,Neutral,Not sure,"₹15,000–₹25,000",1,1,1,1,0
+R290,18–24,Female,East,SEC B,Apple,Price,Satisfied,Definitely,"₹25,001–₹40,000",1,1,0,0,0
+R291,35–44,Male,South,SEC B,Samsung,Brand reputation,Satisfied,Probably,"Above ₹40,000",0,1,1,0,0
+R292,18–24,Female,West,SEC B,Xiaomi,Camera,Neutral,Not sure,"₹15,000–₹25,000",0,0,0,1,1
+R293,45+,Female,South,SEC C,OnePlus,Price,Satisfied,Probably,"Above ₹40,000",1,1,1,0,0
+R294,18–24,Male,North,SEC C,OnePlus,Battery,Very satisfied,Definitely,"Above ₹40,000",1,1,0,0,1
+R295,35–44,Female,West,SEC C,Apple,Performance,Dissatisfied,Probably,"Above ₹40,000",1,1,0,1,0
+R296,45+,Female,West,SEC A,OnePlus,Camera,Satisfied,Definitely not,"Below ₹15,000",1,0,1,1,0
+R297,45+,Male,South,SEC A,Xiaomi,Battery,Very satisfied,Probably,"Above ₹40,000",0,0,1,0,0
+R298,35–44,Male,North,SEC B,OnePlus,Camera,Satisfied,Definitely,"Below ₹15,000",1,1,1,0,1
+R299,35–44,Prefer not to say,North,SEC A,Apple,Battery,Very satisfied,Definitely,"₹15,000–₹25,000",0,1,1,0,0
+R300,35–44,Male,South,SEC B,OnePlus,Battery,Satisfied,Probably,"Above ₹40,000",1,1,0,0,0
